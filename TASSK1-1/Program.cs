@@ -1,4 +1,4 @@
-﻿namespace Task1_1
+﻿namespace Tassk1_2
 {
     internal class Program
     {
@@ -8,31 +8,16 @@
         /// <param name="args"> Аргументы. </param>
         static void Main(string[] args)
         {
-            const double a = 1;
-            const double b = 2;
-            const double c = 2;
-            double x = GetNumber("x = ");
-            double y = GetResult(x, a, b, c);
-            Console.WriteLine($"x = {x}, y = {y}");
-        }
+            double a = GetNumber("a = ");
+            double b = GetNumber("b = ");
 
-        /// <summary>
-        /// Расчитывает значение заданной функции.
-        /// </summary>
-        /// <param name="x"> Аргумент x.</param>
-        /// <param name="a"> Аргумент a.</param>
-        /// <param name="b"> Аргумент b.</param>
-        /// <param name="c"> Аргумент c.</param>
-        /// <returns> Значение функции.</returns>
-        private static double GetResult(
-            double x,
-            double a,
-            double b,
-            double c)
-        {
-            double numerator = a * Math.Abs(x * x * x) + 4.0 / 5 * b;
-            double denominator = c * Math.Sqrt(x * x + 1) + Math.Sin(x);
-            return numerator / denominator;
+            double c = Math.Sqrt(a * a + b * b);
+            double perimeter = a + b + c;
+            double area = a * b / 2.0;
+
+            Console.WriteLine($"c = {c}");
+            Console.WriteLine($"P = {perimeter}");
+            Console.WriteLine($"S = {area}");
         }
 
         /// <summary>
@@ -48,4 +33,3 @@
         }
     }
 }
-
